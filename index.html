@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sweet Cake</title>
+
+  <!-- Bootstrap & Iconos -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    /* 🔹 Estilos generales */
+    body {
+      scroll-behavior: smooth;
+    }
+
+    .jumbotron {
+      background-color: #62008f;
+      color: #ffffff;
+      padding: 100px 25px;
+      text-align: center;
+      position: relative;
+    }
+	.container-fluid {
+      padding: 40px 50px;
+    }
+
+    .bg-gray {
+      background-color: #DCDCDC;
+    }
+
+    footer {
+      padding: 15px;
+      background-color: #DCDCDC;
+      text-align: center;
+    }
+
+    /* 🔹 Navbar mejorada */
+    .navbar {
+      transition: all 0.4s ease;
+      background: transparent;
+    }
+
+    .navbar.scrolled {
+      background-color: rgba(0, 0, 0, 0.7) !important;
+      backdrop-filter: blur(6px);
+    }
+
+	.navbar-brand img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+
+    .navbar-dark .navbar-nav .nav-link {
+      color: white !important;
+      font-weight: 500;
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+
+    .navbar-dark .navbar-nav .nav-link:hover {
+      color: #ff95d7 !important;
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 992px) {
+      .navbar {
+        background-color: rgba(0, 0, 0, 0.85) !important;
+      }
+    }
+
+    /* 🔹 Panel / Card del equipo */
+    .panel {
+      border: 1px solid #ff95d7;
+      border-radius: 5px;
+    }
+	.panel:hover {
+      box-shadow: 3px 7px 30px #ff2ec0;
+      transform: translateY(-5px);
+      transition: all 0.3s ease;
+    }
+
+    .equipo .panel-heading {
+      background-color: #ff2ec0;
+      color: #fff;
+      padding: 25px;
+      border-radius: 5px 5px 0 0;
+    }
+
+    .panel-footer {
+      background-color: #ff95d7;
+      border-radius: 0 0 5px 5px;
+      padding: 10px;
+    }
+
+    /* 🔹 Footer con ícono dorado */
+    footer .bi {
+      font-size: 30px;
+      margin-bottom: 10px;
+      color: #ff95d7;
+      transition: color 0.3s;
+    }
+	footer .bi:hover {
+      color: #ff95d7;
+    }
+  </style>
+</head>
+
+<body id="top">
+
+  <!-- 🔹 Encabezado con navbar integrada -->
+  <header class="jumbotron mt-5 position-relative">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-transparent fixed-top">
+      <div class="container">
+        <!-- LOGO -->
+        <a class="navbar-brand fw-bold d-flex align-items-center" href="#top">
+          <img src="imagenes/logo.png" alt="mi logo">
+          Sweet Cake
+        </a>
+
+        <!-- Botón menú responsive -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- Enlaces -->
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+			<ul class="navbar-nav">
+			  <li class="nav-item"><a class="nav-link" href="#acerca">Acerca</a></li>
+			  <li class="nav-item"><a class="nav-link" href="#Catalogo">Catalogo</a></li>
+			  <li class="nav-item"><a class="nav-link" href="#Personalización">Personalización</a></li>
+			  <li class="nav-item"><a class="nav-link" href="#equipo">Equipo</a></li>
+			  <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+			</ul>
+		  </div>
+		</div>
+	  </nav>
+  
+	  <!-- Contenido principal del header -->
+	  <div class="text-center text-white pt-5 mt-5">
+		<h1>Sweet Cake</h1>
+		<p>Pasteles personalizados</p>
+		<form class="form-inline d-flex justify-content-center mt-3">
+		  <input type="email" class="form-control w-50 me-2" placeholder="Dirección de correo" required>
+		  <button type="submit" class="btn btn-success">Suscribirse</button>
+		</form>
+	  </div>
+	</header>
+ <!-- 🔹 Sección Acerca -->
+ <section id="acerca" class="container-fluid">
+    <div class="row align-items-center">
+      <div class="col-md-8">
+        <h2>Acerca de nuestra compañía</h2>
+        <p>En Sweet Cake creamos pasteles personalizados llenos de sabor, color y creatividad. Cada diseño es único y hecho con amor para que tus celebraciones sean inolvidables.
+           Usamos ingredientes frescos y de calidad para ofrecerte el toque dulce perfecto en cada ocasión..</p>
+        <a href="about.html" class="btn btn-primary btn-lg">Más información</a>
+		
+  </section>
+
+ <!-- 🔹 Sección Valores -->
+ <section class="container-fluid bg-gray">
+    <div class="row align-items-center">
+      <div class="col-md-4">
+        <img src="imagenes/Mas sobre nosotros" alt="valores" class="img-fluid rounded mx-auto d-block">
+      </div>
+      <div class="col-md-8">
+        <h2>Nuestros valores</h2>
+        <p><strong>MISIÓN:</strong> Endulzar los momentos más importantes de nuestros clientes elaborando pasteles personalizados con creatividad, calidad y pasión, brindando una experiencia única en cada celebración.</p>
+        <p><strong>VISIÓN:</strong> Ser una tienda virtual líder en pasteles personalizados reconocida por su innovación, excelencia en el sabor y compromiso con la satisfacción de cada cliente, convirtiéndonos en la primera opción para celebrar con dulzura.</p>
+        <p><strong>VALORES:</strong> Compromiso, Honestidad, creatividad, calidad y Respeto.</p>
+      </div>
+    </div>
+  </section>
+  <!-- 🔹 Catalogo -->
+  <section id="Catalogo" class="container-fluid text-center">
+    <h2>CATALOGO</h2>
+    <div class="row mt-4">
+      <div class="col-md-4"><img src="imagenes/catalogo boda" class="img-fluid" alt="catalogo boda"><h4>BODA</h4></div>
+      <div class="col-md-4"><img src="imagenes/catalogo de cumpleaños" class="img-fluid" alt="catalogo de cumpleaños"><h4>CUMPLEAÑOS</h4></div>
+      <div class="col-md-4"><img src="imagenes/catalogo baby shower" class="img-fluid" alt="catlogo baby shower"><h4>BABY SHOWER</h4></div>
+    </div>
+    <div class="row mt-4">
+      <div class="col-md-6"><img src="imagenes/15 años" class="img-fluid" alt="15 años"><h4>15 AÑOS</h4></div>
+      <div class="col-md-6"><img src="imagenes/personalizado" class="img-fluid" alt="personalizado"><h4>Navidad</h4></div>
+    </div>
+  </section>
+<!-- 🔹 Personalización -->
+<section id="Personalización" class="container-fluid text-center bg-gray">
+    <h2>PERSONALIZACION</h2>
+    <div class="row">
+      <div class="col-md-4"><img src="imagenes/tienda_a.jpg" class="img-fluid" alt="Tienda A"><p><strong>Diseño</strong><br>Adjuntar imagen de referencia</p></div>
+      <div class="col-md-4"><img src="imagenes/tienda_b.jpg" class="img-fluid" alt="Tienda B"><p><strong>Sabor</strong><br>Vainilla, chocolate, otro..</p></div>
+      <div class="col-md-4"><img src="imagenes/tienda_c.jpg" class="img-fluid" alt="Tienda C"><p><strong>Color</strong><br>especificar los colores</p></div>
+    </div>
+  </section>
+<!-- 🔹 Equipo de trabajo -->
+<section id="equipo" class="container-fluid">
+    <div class="text-center">
+      <h2>Equipo de trabajo</h2>
+      <h4>Asistencia inmediata y personalizada</h4>
+    </div>
+    <div class="row text-center">
+      <div class="col-sm-3">
+        <div class="panel equipo">
+          <div class="panel-heading"><img src="imagenes/ser1.png" class="img-fluid" alt="Juan Escobar"></div>
+          <div class="panel-body"><p>Especializado en pasteles bodas</p></div>
+          <div class="panel-footer"><h5>Juan Escobar<br><small>Empleado</small></h5></div>
+        </div>
+      </div>
+      <div class="col-sm-3">
+        <div class="panel equipo">
+          <div class="panel-heading"><img src="imagenes/ser2.png" class="img-fluid" alt="Adriana Fuentes"></div>
+          <div class="panel-body"><p>Especializada en pasteles de cumpleaños</p></div>
+		  <div class="panel-footer"><h5>Adriana Fuentes<br><small>Empleada</small></h5></div>
+        </div>
+      </div>
+      <div class="col-sm-3">
+        <div class="panel equipo">
+          <div class="panel-heading"><img src="imagenes/ser3.png" class="img-fluid" alt="Pedro Arana"></div>
+          <div class="panel-body"><p>Especializada en plaseles de revelación de género</p></div>
+          <div class="panel-footer"><h5>Pedro Arana<br><small>Gerente financiero</small></h5></div>
+        </div>
+      </div>
+      <div class="col-sm-3">
+        <div class="panel equipo">
+          <div class="panel-heading"><img src="imagenes/ser4.png" class="img-fluid" alt="Vicky Figueroa"></div>
+          <div class="panel-body"><p>Realiza las entregas</p></div>
+          <div class="panel-footer"><h5>Vicky Figueroa<br><small>Repartidora</small></h5></div>
+        </div>
+      </div>
+    </div>
+  </section>
+ <!-- 🔹 Contacto -->
+ <section id="contacto" class="container-fluid bg-gray">
+    <h2 class="text-center">Contáctenos</h2>
+    <div class="row mt-4">
+      <div class="col-md-5">
+        <h4><strong>Información de contacto</strong></h4>
+        <p><i class="bi bi-geo-alt"></i> Col. Buenos Aires, Calle Lara N° 4</p>
+        <p><i class="bi bi-telephone"></i> 7558-7577</p>
+        <p><i class="bi bi-envelope"></i> Sweetcake@gmail.com</p>
+      </div>
+      <div class="col-md-7">
+        <form>
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Nombre" required>
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Correo electrónico" required>
+          </div>
+          <div class="mb-3">
+            <textarea class="form-control" rows="4" placeholder="Mensaje" required></textarea>
+		</div>
+		<button type="submit" class="btn btn-primary">Enviar</button>
+	  </form>
+	</div>
+  </div>
+  <div class="mt-4">
+	<div class="ratio ratio-16x9">
+	  <iframe src="https://www.google.com/maps?q=Col.+Buenos+Aires,+Calle+Lara+N°+4,+El+Salvador&output=embed"
+		allowfullscreen="" loading="lazy"></iframe>
+	</div>
+  </div>
+</section>
+
+<!-- 🔹 Footer -->
+<footer>
+    <a href="#top" title="Ir al inicio"><span class="bi bi-house-door-fill"></span></a>
+    <p>Página creada por: 
+      <a href="https://www.mundodeportivo.com" target="_blank">www.mundodeportivo.com</a>
+    </p>
+  </footer>
+
+  <!-- 🔹 Script para navbar dinámica -->
+  <script>
+    window.addEventListener("scroll", function() {
+      const nav = document.querySelector(".navbar");
+      if (window.scrollY > 50) {
+        nav.classList.add("scrolled");
+      } else {
+        nav.classList.remove("scrolled");
+      }
+    });
+  </script>
+
+</body>
+</html>
